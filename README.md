@@ -20,5 +20,7 @@ python dice.py
 
 ## 我学到了什么
 - python -c "import sys; print(sys.executable)"：确认解释器路径在.venv
+- git switch -c docs/improve-readme:这是“新建并切换到一个分支”的命令
+
 ## 问题记录
 无
